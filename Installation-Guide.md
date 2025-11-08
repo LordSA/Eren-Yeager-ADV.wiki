@@ -21,7 +21,7 @@ sudo apt install nodejs npm -y
 
 # Install Git
 sudo apt install git -y
-''''
+'''
 
 ###2. Clone the Repository
 '''bash
