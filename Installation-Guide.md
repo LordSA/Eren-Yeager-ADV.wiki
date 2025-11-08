@@ -20,8 +20,7 @@ sudo apt install python3.11 python3-pip python3.11-venv -y
 sudo apt install nodejs npm -y
 
 # Install Git
-sudo apt install git -y
-'''
+sudo apt install git -y'''
 
 ###2. Clone the Repository
 '''bash
