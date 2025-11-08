@@ -1,0 +1,8 @@
+* [**Welcome to Eren Yeager**](Home)
+* [**🚀 Features**](Features)
+* [**🛠️ Installation Guide (VPS)**](Installation-Guide)
+* [**⚙️ Configuration**](Configuration)
+* [**Commands (Full List)**](Command-List)
+* [**How to Index Files**](How-to-Index-Files)
+* [**Troubleshooting**](Troubleshooting)
+* [**🌟 Credits**](Credits)
