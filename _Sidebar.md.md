@@ -5,4 +5,5 @@
 * [**Commands (Full List)**](Command-List)
 * [**How to Index Files**](How-to-Index-Files)
 * [**Troubleshooting**](Troubleshooting)
+* [**Plugins**](plugins)
 * [**🌟 Credits**](Credits)
