@@ -23,8 +23,14 @@ Find the plugin you want and **click the copy icon** 📋 on the right side of t
 ```bash
 /install https://gist.github.com/LordSA/12a03be38c30da926518d45f33b39846 video.py
 ````
+## 🔄 Automation & Utilities
 
-
+### 📨 Auto Forwarder
+**Features:** Automatically forwards files and messages from a Source channel to a Destination channel instantly.
+**Requirement:** Bot must be **Admin** in both channels.
+```bash
+/install https://gist.github.com/LordSA/f3787dec14a206f7bf4a8bd2a19df8eb autoforward.py
+````
 ---
 
 > **Note:** After copying the command, paste it into your bot's admin chat and send it. The bot will install and restart automatically.
